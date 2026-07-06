@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: triumphant-khayyam-6bb0139b18-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: triumphant-khayyam-6bb0139b18
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: NodePort
